@@ -1,0 +1,161 @@
+import { Meta } from '@storybook/blocks'
+
+<Meta title="Design System/Design Tokens" />
+
+# Design Tokens
+
+Design tokens são os valores fundamentais que definem a identidade visual do projeto.
+
+## Cores
+
+### Paleta Primária
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem', marginTop: '1rem' }}>
+  <div>
+    <h3>Primary (Azul Profundo)</h3>
+    <div style={{ backgroundColor: '#0A2463', height: '60px', borderRadius: '8px', marginBottom: '0.5rem' }}></div>
+    <p><strong>600:</strong> #0A2463</p>
+    <p>Cor principal - confiança e tecnologia</p>
+  </div>
+  <div>
+    <h3>Secondary (Ciano Vibrante)</h3>
+    <div style={{ backgroundColor: '#00D9FF', height: '60px', borderRadius: '8px', marginBottom: '0.5rem' }}></div>
+    <p><strong>500:</strong> #00D9FF</p>
+    <p>Cor secundária - inovação e IA</p>
+  </div>
+  <div>
+    <h3>Tertiary (Verde Esmeralda)</h3>
+    <div style={{ backgroundColor: '#10B981', height: '60px', borderRadius: '8px', marginBottom: '0.5rem' }}></div>
+    <p><strong>500:</strong> #10B981</p>
+    <p>Cor terciária - sucesso e confiança</p>
+  </div>
+  <div>
+    <h3>Accent (Laranja Energético)</h3>
+    <div style={{ backgroundColor: '#F59E0B', height: '60px', borderRadius: '8px', marginBottom: '0.5rem' }}></div>
+    <p><strong>500:</strong> #F59E0B</p>
+    <p>Cor de destaque - urgência e oportunidades</p>
+  </div>
+</div>
+
+### Escala de Cores
+
+Cada cor possui uma escala de 50 a 900:
+
+```tsx
+primary: {
+  50: '#e6ebf5',   // Mais claro
+  100: '#ccd7eb',
+  200: '#99afe7',
+  300: '#6687e3',
+  400: '#335fdf',
+  500: '#1E3A8A',
+  600: '#0A2463',   // Principal
+  700: '#081b4d',
+  800: '#061437',
+  900: '#040d21',   // Mais escuro
+}
+```
+
+## Tipografia
+
+### Fontes
+
+- **Headlines**: Poppins (Bold 700)
+- **Body Text**: Inter (Regular 400, Medium 500)
+- **Bold Text**: Inter (Bold 700, Extra Bold 800)
+- **Código**: JetBrains Mono
+
+### Tamanhos
+
+#### Headlines Fluidas
+
+```css
+headline-1: clamp(1.75rem, 4vw + 1rem, 4rem)  /* Desktop: 4rem, Mobile: 1.75rem */
+headline-2: clamp(1.5rem, 3vw + 0.75rem, 3rem)
+headline-3: clamp(1.25rem, 2vw + 0.5rem, 2.5rem)
+```
+
+#### Body Text
+
+```css
+body: 1rem (16px)
+line-height: 1.7
+font-weight: 400
+```
+
+## Espaçamento
+
+Sistema de espaçamento baseado em múltiplos de 4px:
+
+- `0.5` = 2px
+- `1` = 4px
+- `2` = 8px
+- `4` = 16px
+- `6` = 24px
+- `8` = 32px
+- `12` = 48px
+- `16` = 64px
+
+## Breakpoints Responsivos
+
+```tsx
+xs: '360px'   // Mobile pequeno
+sm: '640px'   // Mobile grande
+md: '768px'   // Tablet
+lg: '1024px'  // Desktop pequeno
+xl: '1280px'  // Desktop médio
+2xl: '1536px' // Desktop grande
+```
+
+## Sombras
+
+```css
+shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05)
+shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1)
+shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1)
+shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1)
+shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1)
+shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25)
+```
+
+## Bordas
+
+```css
+rounded-sm: 2px
+rounded: 4px
+rounded-md: 6px
+rounded-lg: 8px
+rounded-xl: 12px
+rounded-2xl: 16px
+rounded-full: 9999px
+```
+
+## Animações
+
+### Durações
+
+- Rápida: 150ms
+- Normal: 300ms
+- Lenta: 500ms
+- Muito lenta: 1000ms
+
+### Easing
+
+- `ease-in-out`: Transições suaves
+- `ease-out`: Entrada rápida, saída suave
+- `ease-in`: Entrada suave, saída rápida
+
+### Keyframes
+
+```css
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+```
+

@@ -1,0 +1,30 @@
+TRANSCRIÇÃO COMPLETA - Case: Marketing Digital Inteligente
+Duração: 1:35
+Data: 2024
+
+[00:00-00:12] NARRADOR
+Descubra como a empresa DEF multiplicou seus resultados de marketing digital usando automação inteligente e análise de dados avançada com IA.
+
+[00:12-00:28] ANTES - SITUAÇÃO
+A empresa tinha dificuldades em gerenciar múltiplas campanhas simultaneamente. O tempo gasto em criação de conteúdo, agendamento de posts e análise de resultados consumia 30 horas semanais da equipe. A taxa de conversão era de apenas 2,5%, e o custo por aquisição de cliente, ou CAC, estava em AOA 15.000.
+
+[00:28-00:50] SOLUÇÃO - IMPLEMENTAÇÃO
+Desenvolvemos uma plataforma completa de marketing digital automatizado que inclui geração de conteúdo com IA, agendamento inteligente de campanhas, segmentação avançada de audiência e análise preditiva de comportamento. Utilizamos TensorFlow para análise de dados e LangChain para personalização de conteúdo em escala.
+
+[00:50-01:08] DEPOIS - RESULTADOS
+Após a implementação, o tempo gasto em tarefas operacionais caiu para apenas 5 horas semanais, uma redução de 83%. A taxa de conversão aumentou para 6,8%, um crescimento de 172%. O CAC foi reduzido para AOA 4.500, uma economia de 70%. O tráfego do site aumentou em 250%.
+
+[01:08-01:20] DEPOIMENTO
+ANA COSTA, Diretora de Marketing da Empresa DEF: "A automação transformou completamente nossa estratégia de marketing. Conseguimos criar e gerenciar muito mais campanhas com menos recursos, e os resultados superaram todas as expectativas. O ROI das campanhas aumentou em 4,5 vezes."
+
+[01:20-01:35] ENCERRAMENTO
+Resultados finais: aumento de 250% no tráfego, crescimento de 172% na taxa de conversão, redução de 70% no CAC, economia de 83% no tempo operacional, e ROI de 4,5 vezes nas campanhas. Quer resultados similares? Agende uma consultoria gratuita.
+
+---
+MÉTRICAS MENCIONADAS:
+- Tráfego: +250%
+- Taxa de conversão: De 2,5% para 6,8% (+172%)
+- CAC: De AOA 15.000 para AOA 4.500 (-70%)
+- Tempo economizado: 25 horas semanais (-83%)
+- ROI: 4,5x
+

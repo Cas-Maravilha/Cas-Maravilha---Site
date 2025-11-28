@@ -1,0 +1,442 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "back": "Back",
+    "continue": "Continue",
+    "currency": "USD",
+    "phonePrefix": "+1",
+    "dateFormat": "MM/dd/yyyy",
+    "timeFormat": "h:mm a",
+    "datetimeFormat": "MM/dd/yyyy h:mm a",
+    "country": "Angola",
+    "countryCode": "AO"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cases": "Success Cases",
+    "examples": "Examples",
+    "talkToAI": "Talk to AI",
+    "openServicesMenu": "Open services menu",
+    "closeMenu": "Close navigation menu",
+    "openMenu": "Open navigation menu"
+  },
+  "header": {
+    "services": {
+      "automation": {
+        "title": "Process Automation with AI",
+        "description": "RPA, intelligent workflows and system integration"
+      },
+      "agents": {
+        "title": "Custom AI Agents",
+        "description": "Intelligent chatbots and virtual assistants"
+      },
+      "marketing": {
+        "title": "Intelligent Digital Marketing",
+        "description": "Automated campaigns and AI-powered SEO"
+      },
+      "custom": {
+        "title": "Custom Solutions",
+        "description": "Custom apps, SaaS and CRM"
+      }
+    },
+    "links": {
+      "about": "About Us",
+      "cases": "Success Cases",
+      "blog": "Blog",
+      "examples": "Examples"
+    },
+    "mobile": {
+      "currency": "Currency",
+      "language": "Language",
+      "solutions": "Solutions"
+    }
+  },
+  "footer": {
+    "description": "We transform processes into automated intelligence. Specialists in AI, automation and digital marketing in Angola.",
+    "services": "Services",
+    "quickLinks": "Quick Links",
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Receive weekly automation insights directly in your email.",
+      "placeholder": "Your best email",
+      "subscribe": "Subscribe",
+      "subscribed": "Successfully subscribed!",
+      "privacy": "No spam. Cancel anytime."
+    },
+    "contact": {
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "dataProtection": "Data Protection (Angolan Law)",
+      "terms": "Terms of Use"
+    },
+    "copyright": "All rights reserved.",
+    "servicesList": {
+      "automation": "Process Automation with AI",
+      "agents": "Custom AI Agents",
+      "marketing": "Intelligent Digital Marketing",
+      "custom": "Custom Solutions"
+    },
+    "linksList": {
+      "about": "About Us",
+      "cases": "Case Studies",
+      "blog": "Blog",
+      "contact": "Contact"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Your company doesn't need more employees, it needs",
+      "subtitle": "Agency specialized in creating the digital workforce of the future.",
+      "cta": {
+        "primary": "Start Automation",
+        "secondary": "View Success Cases"
+      },
+      "stats": {
+        "projects": "Projects",
+        "satisfaction": "Satisfaction",
+        "costs": "Costs"
+      }
+    },
+    "services": {
+      "title": "Our Core Services",
+      "subtitle": "Complete automation and AI solutions to transform your business",
+      "automation": {
+        "title": "Process Automation with AI",
+        "description": "RPA, intelligent workflows and system integration to optimize your business processes."
+      },
+      "agents": {
+        "title": "Custom AI Agents",
+        "description": "Intelligent chatbots, virtual assistants and predictive analytics tailored to your needs."
+      },
+      "marketing": {
+        "title": "Intelligent Digital Marketing",
+        "description": "Automated campaigns, advanced data analysis and AI-powered SEO."
+      }
+    },
+    "benefits": {
+      "title": "Proven Results",
+      "subtitle": "Our AI automation solutions generate measurable and transformative results for companies in Angola.",
+      "items": {
+        "cost": "Up to 60% reduction in operational costs",
+        "productivity": "3x increase in productivity",
+        "accuracy": "99.9% accuracy in automated processes",
+        "roi": "Proven ROI in less than 6 months"
+      }
+    },
+    "cta": {
+      "title": "Ready to Transform Your Business?",
+      "subtitle": "Schedule a free consultation and discover how AI automation can revolutionize your processes.",
+      "button": "Schedule Free Consultation"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Get in",
+      "titleHighlight": "Contact",
+      "subtitle": "We're ready to transform your processes. Choose your preferred contact method."
+    },
+    "methods": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address"
+    },
+    "form": {
+      "title": "Send Your Message",
+      "leadQualified": "Qualified lead",
+      "offline": "You are offline. The form will be sent automatically when the connection returns.",
+      "pending": "form pending synchronization",
+      "pendingPlural": "forms pending synchronization",
+      "success": "Message sent successfully! We'll contact you soon.",
+      "successOffline": "Form saved! It will be sent automatically when the connection returns.",
+      "error": "Error sending message. Please try again.",
+      "fields": {
+        "name": "Full Name",
+        "email": "Email",
+        "phone": "Phone",
+        "phoneFormat": "Format: +1 XXX XXX XXXX",
+        "company": "Company",
+        "service": "Service of Interest",
+        "servicePlaceholder": "Select a service",
+        "budget": "Estimated Budget",
+        "budgetPlaceholder": "Select a budget",
+        "message": "Message",
+        "messagePlaceholder": "Tell us about your project or needs..."
+      },
+      "submit": "Send Message",
+      "submitting": "Sending..."
+    },
+    "services": [
+      "Process Automation with AI",
+      "Custom AI Agents",
+      "Intelligent Digital Marketing",
+      "Custom Solution Development",
+      "AI Consulting",
+      "Other"
+    ],
+    "budgets": [
+      "Less than 50,000 AOA",
+      "50,000 - 200,000 AOA",
+      "200,000 - 500,000 AOA",
+      "500,000 - 1,000,000 AOA",
+      "More than 1,000,000 AOA"
+    ],
+    "priority": {
+      "high": "High Priority",
+      "medium": "Medium Priority",
+      "low": "Low Priority"
+    },
+    "sidebar": {
+      "whatsapp": {
+        "title": "WhatsApp Chat",
+        "description": "Contact us directly via WhatsApp Business",
+        "action": "Open WhatsApp"
+      },
+      "calendar": {
+        "title": "Schedule Consultation",
+        "description": "Schedule a free 30-minute consultation",
+        "action": "Check Availability"
+      },
+      "chat": {
+        "title": "Live Chat",
+        "description": "Our triage bot is available 24/7 to answer your initial questions.",
+        "action": "Start Chat"
+      },
+      "hours": {
+        "title": "Business Hours",
+        "weekdays": "Monday - Friday:",
+        "saturday": "Saturday:",
+        "sunday": "Sunday:",
+        "closed": "Closed"
+      }
+    },
+    "faq": {
+      "title": "Frequently",
+      "titleHighlight": "Asked Questions",
+      "items": [
+        {
+          "q": "How long does it take to implement an automation solution?",
+          "a": "Time varies according to complexity. Simple projects can take 2-4 weeks, while more complex solutions can take 2-6 months."
+        },
+        {
+          "q": "Do you offer support after implementation?",
+          "a": "Yes! We offer continuous technical support, monitoring and updates to ensure optimized operation."
+        },
+        {
+          "q": "Do you only work with large companies?",
+          "a": "No! We work with companies of all sizes, from startups to large corporations."
+        },
+        {
+          "q": "How does the consultation process work?",
+          "a": "The initial consultation is free and lasts 30 minutes. We analyze your needs and present a personalized proposal."
+        }
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About",
+      "titleHighlight": "CASMARAVILHA",
+      "subtitle": "We are an Angolan digital services agency specialized in transforming processes through artificial intelligence and automation. Our mission is to empower companies with cutting-edge technology adapted to the local context."
+    },
+    "stats": {
+      "projects": "Projects Delivered",
+      "satisfaction": "Satisfied Clients",
+      "experience": "Years of Experience",
+      "team": "Specialized Team"
+    },
+    "history": {
+      "title": "Our",
+      "titleHighlight": "History",
+      "timeline": [
+        {
+          "year": "2020",
+          "title": "Foundation",
+          "description": "CASMARAVILHA is born with the mission to democratize AI automation in Angola."
+        },
+        {
+          "year": "2021",
+          "title": "First Projects",
+          "description": "Successful implementation of automations for leading companies in Luanda."
+        },
+        {
+          "year": "2022",
+          "title": "Service Expansion",
+          "description": "Launch of AI agent solutions and intelligent digital marketing."
+        },
+        {
+          "year": "2023",
+          "title": "Recognition",
+          "description": "Certifications in AI technologies and strategic partnerships with global leaders."
+        },
+        {
+          "year": "2024",
+          "title": "Market Leadership",
+          "description": "Reference in AI automation in Angola, with over 50 projects delivered."
+        }
+      ]
+    },
+    "values": {
+      "title": "Our",
+      "titleHighlight": "Values",
+      "innovation": {
+        "title": "Innovation",
+        "description": "Always at the forefront of the latest AI and automation technologies."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "Commitment to quality and results that exceed expectations."
+      },
+      "transparency": {
+        "title": "Transparency",
+        "description": "Clear and honest communication at all stages of the project."
+      },
+      "partnership": {
+        "title": "Partnership",
+        "description": "We work as an extension of your team, focused on your success."
+      }
+    },
+    "team": {
+      "title": "Our",
+      "titleHighlight": "Team",
+      "subtitle": "Specialized professionals passionate about transforming businesses with technology"
+    },
+    "certifications": {
+      "title": "Certifications and",
+      "titleHighlight": "Partnerships",
+      "subtitle": "Recognition and partnerships with leading technology and AI players"
+    },
+    "cta": {
+      "title": "Want to Be Part of Our History?",
+      "subtitle": "Get in touch and discover how we can transform your business together.",
+      "button": "Contact Us"
+    }
+  },
+  "cases": {
+    "hero": {
+      "title": "Case",
+      "titleHighlight": "Studies",
+      "subtitle": "Discover how we transform processes and generate measurable results for companies in Angola"
+    },
+    "filters": {
+      "search": "Search case studies...",
+      "filterBy": "Filter by:",
+      "results": "case found",
+      "resultsPlural": "cases found",
+      "clear": "Clear filters"
+    },
+    "noResults": "No cases found with the selected filters.",
+    "related": {
+      "title": "Explore Our",
+      "titleHighlight": "Services",
+      "subtitle": "Discover how we can help your business with automation and AI solutions",
+      "learnMore": "Learn more"
+    },
+    "cta": {
+      "title": "Want to Be Our Next Success Case?",
+      "subtitle": "Get in touch and discover how we can transform your processes and generate measurable results.",
+      "contact": "Contact Us",
+      "blog": "Read Blog Articles"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "CASMARAVILHA",
+      "titleHighlight": "Blog",
+      "subtitle": "Insights, trends and practical guides on AI, automation and digital marketing"
+    },
+    "filters": {
+      "search": "Search articles...",
+      "results": "article found",
+      "resultsPlural": "articles found",
+      "filteredBy": "Filtered by:",
+      "clear": "Clear filters"
+    },
+    "noResults": "No articles found with the selected filters.",
+    "readMore": "Read more",
+    "related": {
+      "title": "Ready to",
+      "titleHighlight": "Apply",
+      "subtitle": "Transform knowledge into results with our practical solutions",
+      "explore": "Explore service",
+      "viewCases": "View success cases"
+    },
+    "newsletter": {
+      "title": "Receive Our Articles by Email",
+      "subtitle": "Stay up to date with the latest AI and automation trends",
+      "placeholder": "Your email",
+      "subscribe": "Subscribe",
+      "contact": "Or talk directly with our specialists"
+    }
+  },
+  "services": {
+    "automation": {
+      "title": "Process Automation with AI",
+      "problem": "Do your employees spend 20 hours a week on repetitive tasks?",
+      "solution": "Transform manual processes into intelligent automated operations. Reduce costs, increase efficiency and free your team for strategic tasks with automation solutions that work 24/7."
+    },
+    "agents": {
+      "title": "Custom AI Agents",
+      "problem": "Need to scale support without increasing costs?",
+      "solution": "Intelligent chatbots and virtual assistants that resolve 80% of inquiries automatically, available 24/7 and integrated with your systems."
+    },
+    "marketing": {
+      "title": "Intelligent Digital Marketing",
+      "problem": "Inefficient campaigns and hard-to-measure ROI?",
+      "solution": "AI-powered digital marketing strategies, with campaign automation, predictive analytics and continuous optimization to maximize results."
+    }
+  },
+  "roi": {
+    "title": "Calculate Your ROI",
+    "subtitle": "Enter your current metrics and see the projected savings with automation.",
+    "privacy": "All data stays in your browser - privacy guaranteed",
+    "inputs": {
+      "hours": "Hours spent per week on repetitive tasks",
+      "cost": "Average cost per hour (employee)",
+      "volume": "Process volume/month",
+      "reduction": "Expected reduction with automation"
+    },
+    "current": {
+      "title": "Current Cost",
+      "month": "Per month",
+      "year": "Per year"
+    },
+    "savings": {
+      "title": "Projected Savings",
+      "hours": "Hours saved/month",
+      "month": "Savings/month",
+      "year": "Savings/year"
+    },
+    "investment": {
+      "title": "Return on Investment",
+      "roi": "Estimated ROI",
+      "payback": "Payback"
+    },
+    "cta": {
+      "title": "Ready to save?",
+      "subtitle": "Talk to our specialists and discover how we can help",
+      "button": "Request Free Consultation"
+    }
+  },
+  "currency": {
+    "title": "Currency",
+    "update": "Update rates",
+    "updating": "Updating...",
+    "updated": "Updated"
+  }
+}

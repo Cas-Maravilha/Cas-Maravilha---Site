@@ -1,0 +1,72 @@
+/**
+ * EXEMPLO DE API ROUTE PARA INTEGRAÇÃO COM IA
+ * 
+ * Renomeie este arquivo para route.ts e configure suas variáveis de ambiente
+ * 
+ * Requisitos:
+ * - npm install openai (ou @anthropic-ai/sdk)
+ * - Variáveis de ambiente configuradas
+ */
+
+import { NextRequest, NextResponse } from 'next/server'
+import { CAS_SYSTEM_PROMPT, CAS_API_CONFIG } from '@/lib/casPrompt'
+
+// Exemplo com OpenAI
+// import OpenAI from 'openai'
+// const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY })
+
+// Exemplo com Anthropic
+// import Anthropic from '@anthropic-ai/sdk'
+// const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY })
+
+export async function POST(request: NextRequest) {
+  try {
+    const { message, conversationHistory, leadData } = await request.json()
+
+    // Construir histórico de conversa
+    const messages = [
+      { role: 'system', content: CAS_SYSTEM_PROMPT },
+      ...conversationHistory.map((msg: any) => ({
+        role: msg.type === 'user' ? 'user' : 'assistant',
+        content: msg.text,
+      })),
+      { role: 'user', content: message },
+    ]
+
+    // Chamar API de IA
+    // EXEMPLO COM OPENAI:
+    // const completion = await openai.chat.completions.create({
+    //   model: 'gpt-4',
+    //   messages,
+    //   temperature: CAS_API_CONFIG.temperature,
+    //   max_tokens: CAS_API_CONFIG.maxTokens,
+    // })
+    // const response = completion.choices[0].message.content
+
+    // EXEMPLO COM ANTHROPIC:
+    // const completion = await anthropic.messages.create({
+    //   model: 'claude-3-5-sonnet-20241022',
+    //   system: CAS_SYSTEM_PROMPT,
+    //   messages: conversationHistory.map((msg: any) => ({
+    //     role: msg.type === 'user' ? 'user' : 'assistant',
+    //     content: msg.text,
+    //   })),
+    //   max_tokens: CAS_API_CONFIG.maxTokens,
+    // })
+    // const response = completion.content[0].text
+
+    // Por enquanto, retorna null para usar fallback local
+    return NextResponse.json({ 
+      response: null, // Quando implementado, retornar resposta da API
+      fallback: true 
+    })
+
+  } catch (error) {
+    console.error('Erro na API de chat:', error)
+    return NextResponse.json(
+      { error: 'Erro ao processar mensagem', fallback: true },
+      { status: 500 }
+    )
+  }
+}
+

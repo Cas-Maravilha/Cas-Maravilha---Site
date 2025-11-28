@@ -1,0 +1,3 @@
+# Executa lint-staged para rodar lint e testes apenas nos arquivos modificados
+# lint-staged já executa os testes relacionados automaticamente
+npx lint-staged

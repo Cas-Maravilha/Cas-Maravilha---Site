@@ -1,0 +1,49 @@
+========================================
+  SERVIDOR INICIANDO...
+========================================
+
+O servidor está sendo iniciado em background.
+
+AGUARDE até ver no terminal:
+  ✓ Ready in X.Xs
+  - Local: http://localhost:3000
+
+========================================
+  QUANDO ESTIVER PRONTO:
+========================================
+
+1. ACESSE NO NAVEGADOR:
+   http://localhost:3000/pwa-preview
+
+2. VOCÊ VERÁ:
+   ✅ Status do Service Worker
+   ✅ Status do Manifest
+   ✅ Preview de todos os 8 ícones (72x72 até 512x512)
+   ✅ Botão de instalação (se disponível)
+   ✅ Instruções para testar em dispositivo
+
+========================================
+  TESTAR NO DISPOSITIVO:
+========================================
+
+1. Descubra seu IP:
+   ipconfig
+   (Procure "IPv4")
+
+2. No dispositivo (mesma Wi-Fi):
+   http://SEU_IP:3000/pwa-preview
+
+3. Instalar PWA:
+   Android: Menu → "Adicionar à tela inicial"
+   iOS: Compartilhar → "Adicionar à Tela de Início"
+
+========================================
+  PERSONALIZAR ÍCONE:
+========================================
+
+1. Edite: public/icons/icon-base.svg
+2. Execute: node scripts/generate-pwa-icons.js
+3. Verifique: http://localhost:3000/pwa-preview
+
+========================================
+

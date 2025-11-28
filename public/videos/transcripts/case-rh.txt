@@ -1,0 +1,29 @@
+TRANSCRIÇÃO COMPLETA - Case: Automação de Processos de RH
+Duração: 1:25
+Data: 2024
+
+[00:00-00:10] NARRADOR
+Veja como a empresa ABC revolucionou seu departamento de recursos humanos com automação inteligente, eliminando tarefas repetitivas e aumentando a satisfação dos colaboradores.
+
+[00:10-00:22] ANTES - SITUAÇÃO
+O processo de recrutamento era completamente manual. A equipe de RH gastava em média 20 horas semanais apenas triando currículos e agendando entrevistas. O tempo médio para preencher uma vaga era de 45 dias, e muitos candidatos qualificados eram perdidos devido à demora no processo.
+
+[00:22-00:40] SOLUÇÃO - IMPLEMENTAÇÃO
+Implementamos um sistema completo de automação de RH que inclui triagem inteligente de currículos usando IA, agendamento automático de entrevistas, e integração com plataformas de recrutamento. O sistema utiliza LangChain para processamento de linguagem natural e análise de fit cultural.
+
+[00:40-00:55] DEPOIS - RESULTADOS
+Agora, o processo de triagem é feito automaticamente em minutos, reduzindo o tempo de recrutamento de 45 para 15 dias, uma redução de 67%. A equipe de RH economiza 18 horas semanais, que são redirecionadas para atividades estratégicas como desenvolvimento de talentos e retenção.
+
+[00:55-01:10] DEPOIMENTO
+JOÃO SANTOS, Gerente de RH da Empresa ABC: "A automação não apenas acelerou nossos processos, mas também melhorou a qualidade das contratações. Conseguimos identificar candidatos mais alinhados com nossa cultura organizacional. A satisfação da equipe de RH aumentou significativamente."
+
+[01:10-01:25] ENCERRAMENTO
+Resultados alcançados: redução de 67% no tempo de recrutamento, economia de 18 horas semanais, aumento de 40% na satisfação da equipe de RH, e melhoria de 35% na qualidade das contratações. Transforme seu RH também. Entre em contato conosco.
+
+---
+MÉTRICAS MENCIONADAS:
+- Tempo de recrutamento: De 45 para 15 dias (-67%)
+- Horas economizadas: 18 horas semanais
+- Satisfação da equipe: +40%
+- Qualidade das contratações: +35%
+

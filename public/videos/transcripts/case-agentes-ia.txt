@@ -1,0 +1,29 @@
+TRANSCRIÇÃO COMPLETA - Case: Agentes de IA para Atendimento
+Duração: 1:20
+Data: 2024
+
+[00:00-00:10] NARRADOR
+Conheça como a empresa GHI implementou agentes de IA para transformar seu atendimento ao cliente, oferecendo suporte 24 horas por dia, 7 dias por semana.
+
+[00:10-00:23] ANTES - SITUAÇÃO
+O atendimento ao cliente era feito apenas durante horário comercial, de segunda a sexta. A equipe de atendimento recebia em média 200 solicitações diárias, mas conseguia responder apenas 120, deixando 80 clientes sem resposta no mesmo dia. O tempo médio de resposta era de 4 horas, e a satisfação do cliente estava em 68%.
+
+[00:23-00:40] SOLUÇÃO - IMPLEMENTAÇÃO
+Desenvolvemos um agente de IA personalizado usando GPT-4 e LangChain, treinado especificamente com o conhecimento da empresa e integrado ao sistema CRM. O agente é capaz de responder 80% das perguntas comuns automaticamente, escalando casos complexos para a equipe humana quando necessário.
+
+[00:40-00:55] DEPOIS - RESULTADOS
+Agora, o atendimento funciona 24/7, respondendo a todas as 200 solicitações diárias em tempo real. O tempo médio de resposta caiu para 30 segundos, uma redução de 98%. A satisfação do cliente aumentou para 92%, e a equipe humana pode focar em casos mais complexos e estratégicos.
+
+[00:55-01:08] DEPOIMENTO
+CARLOS MENDES, Gerente de Atendimento da Empresa GHI: "O agente de IA revolucionou nosso atendimento. Conseguimos oferecer suporte imediato a todos os clientes, a qualquer hora do dia. A equipe está mais satisfeita porque pode focar em resolver problemas complexos ao invés de responder perguntas repetitivas."
+
+[01:08-01:20] ENCERRAMENTO
+Resultados alcançados: atendimento 24/7, redução de 98% no tempo de resposta, aumento de 24 pontos percentuais na satisfação do cliente, e 100% das solicitações respondidas. Quer melhorar seu atendimento também? Fale conosco.
+
+---
+MÉTRICAS MENCIONADAS:
+- Tempo de resposta: De 4 horas para 30 segundos (-98%)
+- Solicitações respondidas: De 60% para 100% (+67%)
+- Satisfação do cliente: De 68% para 92% (+24 pontos percentuais)
+- Disponibilidade: De 40h/semana para 24/7
+

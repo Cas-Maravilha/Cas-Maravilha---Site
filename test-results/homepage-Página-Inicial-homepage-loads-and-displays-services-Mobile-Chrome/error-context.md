@@ -1,0 +1,163 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [active]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - navigation [ref=e7]:
+          - button "previous" [disabled] [ref=e8]:
+            - img "previous" [ref=e9]
+          - generic [ref=e11]:
+            - generic [ref=e12]: 1/
+            - text: "1"
+          - button "next" [disabled] [ref=e13]:
+            - img "next" [ref=e14]
+        - generic [ref=e17]:
+          - img [ref=e18]
+          - generic "Latest available version is detected (16.0.5)." [ref=e20]: Next.js 16.0.5
+          - generic [ref=e21]: Turbopack
+      - dialog "Runtime Error" [ref=e23]:
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - generic [ref=e30]: Runtime Error
+              - generic [ref=e31]:
+                - button "Copy Error Info" [ref=e32] [cursor=pointer]:
+                  - img [ref=e33]
+                - button "No related documentation found" [disabled] [ref=e35]:
+                  - img [ref=e36]
+                - link "Learn more about enabling Node.js inspector for server code with Chrome DevTools" [ref=e38] [cursor=pointer]:
+                  - /url: https://nextjs.org/docs/app/building-your-application/configuring/debugging#server-side-code
+                  - img [ref=e39]
+            - generic [ref=e48]: No intl context found. Have you configured the provider? See https://next-intl.dev/docs/usage/configuration#server-client-components
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - paragraph [ref=e52]:
+                - img [ref=e54]
+                - generic [ref=e57]: app\[locale]\layout.tsx (147:9) @ LocaleLayout
+                - button "Open in editor" [ref=e58] [cursor=pointer]:
+                  - img [ref=e60]
+              - generic [ref=e63]:
+                - generic [ref=e64]: 145 | </head>
+                - generic [ref=e65]: "146 | <body className={`${inter.variable} ${interBold.variable} ${poppins.variable} ${inter.className}`}>"
+                - generic [ref=e66]: "> 147 | <ErrorBoundary>"
+                - generic [ref=e67]: "| ^"
+                - generic [ref=e68]: "148 | <NextIntlClientProvider messages={messages}>"
+                - generic [ref=e69]: 149 | <MotionProvider>
+                - generic [ref=e70]: 150 | <a
+            - generic [ref=e71]:
+              - paragraph [ref=e73]:
+                - text: Call Stack
+                - generic [ref=e74]: "16"
+              - generic [ref=e75]:
+                - generic [ref=e76]:
+                  - text: useIntlContext
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e77] [cursor=pointer]:
+                    - img [ref=e78]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_00526c18._.js (5309:15)
+              - generic [ref=e80]:
+                - generic [ref=e81]:
+                  - text: useLocale
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e82] [cursor=pointer]:
+                    - img [ref=e83]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_00526c18._.js (5371:12)
+              - generic [ref=e85]:
+                - generic [ref=e86]:
+                  - text: Link
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e87] [cursor=pointer]:
+                    - img [ref=e88]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_00526c18._.js (7651:38)
+              - generic [ref=e90]:
+                - generic [ref=e91]:
+                  - text: Object.react_stack_bottom_frame
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e92] [cursor=pointer]:
+                    - img [ref=e93]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (14816:24)
+              - generic [ref=e95]:
+                - generic [ref=e96]:
+                  - text: renderWithHooks
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e97] [cursor=pointer]:
+                    - img [ref=e98]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (4645:24)
+              - generic [ref=e100]:
+                - generic [ref=e101]:
+                  - text: updateForwardRef
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e102] [cursor=pointer]:
+                    - img [ref=e103]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (5933:21)
+              - generic [ref=e105]:
+                - generic [ref=e106]:
+                  - text: beginWork
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e107] [cursor=pointer]:
+                    - img [ref=e108]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (6777:24)
+              - generic [ref=e110]:
+                - generic [ref=e111]:
+                  - text: runWithFiberInDEV
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e112] [cursor=pointer]:
+                    - img [ref=e113]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (959:74)
+              - generic [ref=e115]:
+                - generic [ref=e116]:
+                  - text: performUnitOfWork
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e117] [cursor=pointer]:
+                    - img [ref=e118]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (9556:97)
+              - generic [ref=e120]:
+                - generic [ref=e121]:
+                  - text: workLoopSync
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e122] [cursor=pointer]:
+                    - img [ref=e123]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (9450:40)
+              - generic [ref=e125]:
+                - generic [ref=e126]:
+                  - text: renderRootSync
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e127] [cursor=pointer]:
+                    - img [ref=e128]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (9434:13)
+              - generic [ref=e130]:
+                - generic [ref=e131]:
+                  - text: performWorkOnRoot
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e132] [cursor=pointer]:
+                    - img [ref=e133]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (9062:186)
+              - generic [ref=e135]:
+                - generic [ref=e136]:
+                  - text: performWorkOnRootViaSchedulerTask
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e137] [cursor=pointer]:
+                    - img [ref=e138]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js (10224:9)
+              - generic [ref=e140]:
+                - generic [ref=e141]:
+                  - text: MessagePort.performWorkUntilDeadline
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e142] [cursor=pointer]:
+                    - img [ref=e143]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/node_modules_next_dist_compiled_a0e4c7b4._.js (2647:64)
+              - generic [ref=e145]:
+                - generic [ref=e146]:
+                  - text: ErrorBoundary.render
+                  - button "Sourcemapping failed. Click to log cause of error." [ref=e147] [cursor=pointer]:
+                    - img [ref=e148]
+                - text: file:///D:/Usuario/Maravilha/Desktop/Cas%20Maravilha%20-%20Site/.next/dev/static/chunks/_f8b132f0._.js (4169:235)
+              - generic [ref=e150]:
+                - generic [ref=e151]:
+                  - text: LocaleLayout
+                  - button "Open LocaleLayout in editor" [ref=e152] [cursor=pointer]:
+                    - img [ref=e153]
+                - text: app\[locale]\layout.tsx (147:9)
+        - generic [ref=e155]: "1"
+        - generic [ref=e156]: "2"
+    - generic [ref=e161] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=e162]:
+        - img [ref=e163]
+      - generic [ref=e166]:
+        - button "Open issues overlay" [ref=e167]:
+          - generic [ref=e168]:
+            - generic [ref=e169]: "0"
+            - generic [ref=e170]: "1"
+          - generic [ref=e171]: Issue
+        - button "Collapse issues badge" [ref=e172]:
+          - img [ref=e173]
+  - 'heading "Application error: a client-side exception has occurred while loading localhost (see the browser console for more information)." [level=2] [ref=e177]'
+```

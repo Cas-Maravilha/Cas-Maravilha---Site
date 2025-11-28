@@ -1,0 +1,442 @@
+{
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "back": "Voltar",
+    "continue": "Continuar",
+    "currency": "AOA",
+    "phonePrefix": "+244",
+    "dateFormat": "dd/MM/yyyy",
+    "timeFormat": "HH:mm",
+    "datetimeFormat": "dd/MM/yyyy HH:mm",
+    "country": "Angola",
+    "countryCode": "AO"
+  },
+  "nav": {
+    "home": "Início",
+    "services": "Soluções",
+    "about": "Sobre Nós",
+    "blog": "Blog",
+    "contact": "Contato",
+    "cases": "Casos de Sucesso",
+    "examples": "Exemplos",
+    "talkToAI": "Falar com IA",
+    "openServicesMenu": "Abrir menu de soluções",
+    "closeMenu": "Fechar menu de navegação",
+    "openMenu": "Abrir menu de navegação"
+  },
+  "header": {
+    "services": {
+      "automation": {
+        "title": "Automação de Processos com IA",
+        "description": "RPA, workflows inteligentes e integração de sistemas"
+      },
+      "agents": {
+        "title": "Agentes de IA Personalizados",
+        "description": "Chatbots inteligentes e assistentes virtuais"
+      },
+      "marketing": {
+        "title": "Marketing Digital Inteligente",
+        "description": "Campanhas automatizadas e SEO com IA"
+      },
+      "custom": {
+        "title": "Soluções Personalizadas",
+        "description": "Apps, SaaS e CRM customizados"
+      }
+    },
+    "links": {
+      "about": "Sobre Nós",
+      "cases": "Casos de Sucesso",
+      "blog": "Blog",
+      "examples": "Exemplos"
+    },
+    "mobile": {
+      "currency": "Moeda",
+      "language": "Idioma",
+      "solutions": "Soluções"
+    }
+  },
+  "footer": {
+    "description": "Transformamos processos em inteligência automatizada. Especialistas em IA, automação e marketing digital em Angola.",
+    "services": "Serviços",
+    "quickLinks": "Links Rápidos",
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Receba pílulas semanais de automação diretamente no seu email.",
+      "placeholder": "Seu melhor email",
+      "subscribe": "Inscrever",
+      "subscribed": "Inscrito com sucesso!",
+      "privacy": "Sem spam. Cancelar a qualquer momento."
+    },
+    "contact": {
+      "email": "Email",
+      "phone": "Telefone",
+      "location": "Localização"
+    },
+    "legal": {
+      "privacy": "Política de Privacidade",
+      "dataProtection": "Proteção de Dados (Lei Angolana)",
+      "terms": "Termos de Uso"
+    },
+    "copyright": "Todos os direitos reservados.",
+    "servicesList": {
+      "automation": "Automação de Processos com IA",
+      "agents": "Agentes de IA Personalizados",
+      "marketing": "Marketing Digital Inteligente",
+      "custom": "Soluções Personalizadas"
+    },
+    "linksList": {
+      "about": "Sobre Nós",
+      "cases": "Estudos de Caso",
+      "blog": "Blog",
+      "contact": "Contato"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Sua empresa não precisa de mais funcionários, precisa de",
+      "subtitle": "Agência especializada em criar a força de trabalho digital do futuro.",
+      "cta": {
+        "primary": "Iniciar Automação",
+        "secondary": "Ver Casos de Sucesso"
+      },
+      "stats": {
+        "projects": "Projetos",
+        "satisfaction": "Satisfação",
+        "costs": "Custos"
+      }
+    },
+    "services": {
+      "title": "Nossos Serviços Core",
+      "subtitle": "Soluções completas de automação e IA para transformar seu negócio",
+      "automation": {
+        "title": "Automação de Processos com IA",
+        "description": "Transforme seus processos empresariais com RPA, workflows inteligentes e integração de sistemas para otimizar seus processos de negócio."
+      },
+      "agents": {
+        "title": "Agentes de IA Personalizados",
+        "description": "Chatbots inteligentes, assistentes virtuais e análise preditiva adaptados às suas necessidades."
+      },
+      "marketing": {
+        "title": "Marketing Digital Inteligente",
+        "description": "Campanhas automatizadas, análise de dados avançada e SEO impulsionado por IA."
+      }
+    },
+    "benefits": {
+      "title": "Resultados Comprovados",
+      "subtitle": "Nossas soluções de automação com IA geram resultados mensuráveis e transformadores para empresas em Angola.",
+      "items": {
+        "cost": "Redução de custos operacionais em até 60%",
+        "productivity": "Aumento de produtividade em 3x",
+        "accuracy": "Precisão de 99.9% em processos automatizados",
+        "roi": "ROI comprovado em menos de 6 meses"
+      }
+    },
+    "cta": {
+      "title": "Pronto para Transformar seu Negócio?",
+      "subtitle": "Agende uma consultoria gratuita e descubra como a automação com IA pode revolucionar seus processos.",
+      "button": "Agendar Consultoria Gratuita"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Entre em",
+      "titleHighlight": "Contato",
+      "subtitle": "Estamos prontos para transformar seus processos. Escolha a forma de contato que preferir."
+    },
+    "methods": {
+      "email": "Email",
+      "phone": "Telefone",
+      "address": "Endereço"
+    },
+    "form": {
+      "title": "Envie sua Mensagem",
+      "leadQualified": "Lead qualificado",
+      "offline": "Você está offline. O formulário será enviado automaticamente quando a conexão voltar.",
+      "pending": "formulário aguardando sincronização",
+      "pendingPlural": "formulários aguardando sincronização",
+      "success": "Mensagem enviada com sucesso! Entraremos em contato em breve.",
+      "successOffline": "Formulário salvo! Será enviado automaticamente quando a conexão voltar.",
+      "error": "Erro ao enviar mensagem. Tente novamente.",
+      "fields": {
+        "name": "Nome Completo",
+        "email": "Email",
+        "phone": "Telefone",
+        "phoneFormat": "Formato: +244 XXX XXX XXX",
+        "company": "Empresa",
+        "service": "Serviço de Interesse",
+        "servicePlaceholder": "Selecione um serviço",
+        "budget": "Orçamento Estimado",
+        "budgetPlaceholder": "Selecione um orçamento",
+        "message": "Mensagem",
+        "messagePlaceholder": "Conte-nos sobre seu projeto ou necessidade..."
+      },
+      "submit": "Enviar Mensagem",
+      "submitting": "Enviando..."
+    },
+    "services": [
+      "Automação de Processos com IA",
+      "Agentes de IA Personalizados",
+      "Marketing Digital Inteligente",
+      "Desenvolvimento de Soluções Personalizadas",
+      "Consultoria em IA",
+      "Outro"
+    ],
+    "budgets": [
+      "Menos de 50.000 AOA",
+      "50.000 - 200.000 AOA",
+      "200.000 - 500.000 AOA",
+      "500.000 - 1.000.000 AOA",
+      "Mais de 1.000.000 AOA"
+    ],
+    "priority": {
+      "high": "Alta Prioridade",
+      "medium": "Média Prioridade",
+      "low": "Baixa Prioridade"
+    },
+    "sidebar": {
+      "whatsapp": {
+        "title": "Chat no WhatsApp",
+        "description": "Fale conosco diretamente pelo WhatsApp Business",
+        "action": "Abrir WhatsApp"
+      },
+      "calendar": {
+        "title": "Agendar Consultoria",
+        "description": "Agende uma consultoria gratuita de 30 minutos",
+        "action": "Verificar Disponibilidade"
+      },
+      "chat": {
+        "title": "Chat ao Vivo",
+        "description": "Nosso bot de triagem está disponível 24/7 para responder suas perguntas iniciais.",
+        "action": "Iniciar Chat"
+      },
+      "hours": {
+        "title": "Horário de Atendimento",
+        "weekdays": "Segunda - Sexta:",
+        "saturday": "Sábado:",
+        "sunday": "Domingo:",
+        "closed": "Fechado"
+      }
+    },
+    "faq": {
+      "title": "Perguntas",
+      "titleHighlight": "Frequentes",
+      "items": [
+        {
+          "q": "Quanto tempo leva para implementar uma solução de automação?",
+          "a": "O tempo varia conforme a complexidade. Projetos simples podem levar 2-4 semanas, enquanto soluções mais complexas podem levar 2-6 meses."
+        },
+        {
+          "q": "Vocês oferecem suporte após a implementação?",
+          "a": "Sim! Oferecemos suporte técnico contínuo, monitoramento e atualizações para garantir o funcionamento otimizado."
+        },
+        {
+          "q": "Trabalham apenas com empresas grandes?",
+          "a": "Não! Trabalhamos com empresas de todos os tamanhos, desde startups até grandes corporações."
+        },
+        {
+          "q": "Como funciona o processo de consultoria?",
+          "a": "A consultoria inicial é gratuita e dura 30 minutos. Analisamos suas necessidades e apresentamos uma proposta personalizada."
+        }
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Sobre a",
+      "titleHighlight": "CASMARAVILHA",
+      "subtitle": "Somos uma agência de serviços digitais angolana especializada em transformar processos através de inteligência artificial e automação. Nossa missão é capacitar empresas com tecnologia de ponta adaptada ao contexto local."
+    },
+    "stats": {
+      "projects": "Projetos Entregues",
+      "satisfaction": "Clientes Satisfeitos",
+      "experience": "Anos de Experiência",
+      "team": "Equipe Especializada"
+    },
+    "history": {
+      "title": "Nossa",
+      "titleHighlight": "História",
+      "timeline": [
+        {
+          "year": "2020",
+          "title": "Fundação",
+          "description": "CASMARAVILHA nasce com a missão de democratizar a automação com IA em Angola."
+        },
+        {
+          "year": "2021",
+          "title": "Primeiros Projetos",
+          "description": "Implementação bem-sucedida de automações para empresas líderes em Luanda."
+        },
+        {
+          "year": "2022",
+          "title": "Expansão de Serviços",
+          "description": "Lançamento de soluções de agentes de IA e marketing digital inteligente."
+        },
+        {
+          "year": "2023",
+          "title": "Reconhecimento",
+          "description": "Certificações em tecnologias de IA e parcerias estratégicas com líderes globais."
+        },
+        {
+          "year": "2024",
+          "title": "Liderança de Mercado",
+          "description": "Referência em automação com IA em Angola, com mais de 50 projetos entregues."
+        }
+      ]
+    },
+    "values": {
+      "title": "Nossos",
+      "titleHighlight": "Valores",
+      "innovation": {
+        "title": "Inovação",
+        "description": "Sempre na vanguarda das tecnologias mais recentes de IA e automação."
+      },
+      "excellence": {
+        "title": "Excelência",
+        "description": "Compromisso com qualidade e resultados que superam expectativas."
+      },
+      "transparency": {
+        "title": "Transparência",
+        "description": "Comunicação clara e honesta em todas as etapas do projeto."
+      },
+      "partnership": {
+        "title": "Parceria",
+        "description": "Trabalhamos como extensão da sua equipe, focados no seu sucesso."
+      }
+    },
+    "team": {
+      "title": "Nossa",
+      "titleHighlight": "Equipe",
+      "subtitle": "Profissionais especializados e apaixonados por transformar negócios com tecnologia"
+    },
+    "certifications": {
+      "title": "Certificações e",
+      "titleHighlight": "Parcerias",
+      "subtitle": "Reconhecimento e parcerias com os principais players de tecnologia e IA"
+    },
+    "cta": {
+      "title": "Quer Fazer Parte da Nossa História?",
+      "subtitle": "Entre em contato e descubra como podemos transformar seu negócio juntos.",
+      "button": "Fale Conosco"
+    }
+  },
+  "cases": {
+    "hero": {
+      "title": "Estudos de",
+      "titleHighlight": "Caso",
+      "subtitle": "Descubra como transformamos processos e geramos resultados mensuráveis para empresas em Angola"
+    },
+    "filters": {
+      "search": "Buscar casos de estudo...",
+      "filterBy": "Filtrar por:",
+      "results": "caso encontrado",
+      "resultsPlural": "casos encontrados",
+      "clear": "Limpar filtros"
+    },
+    "noResults": "Nenhum caso encontrado com os filtros selecionados.",
+    "related": {
+      "title": "Explore Nossos",
+      "titleHighlight": "Serviços",
+      "subtitle": "Descubra como podemos ajudar seu negócio com soluções de automação e IA",
+      "learnMore": "Saiba mais"
+    },
+    "cta": {
+      "title": "Quer ser nosso Próximo Caso de Sucesso?",
+      "subtitle": "Entre em contato e descubra como podemos transformar seus processos e gerar resultados mensuráveis.",
+      "contact": "Fale Conosco",
+      "blog": "Ler Artigos do Blog"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Blog",
+      "titleHighlight": "CASMARAVILHA",
+      "subtitle": "Insights, tendências e guias práticos sobre IA, automação e marketing digital"
+    },
+    "filters": {
+      "search": "Buscar artigos...",
+      "results": "artigo encontrado",
+      "resultsPlural": "artigos encontrados",
+      "filteredBy": "Filtrado por:",
+      "clear": "Limpar filtros"
+    },
+    "noResults": "Nenhum artigo encontrado com os filtros selecionados.",
+    "readMore": "Ler mais",
+    "related": {
+      "title": "Pronto para",
+      "titleHighlight": "Aplicar",
+      "subtitle": "Transforme conhecimento em resultados com nossas soluções práticas",
+      "explore": "Explorar serviço",
+      "viewCases": "Ver casos de sucesso"
+    },
+    "newsletter": {
+      "title": "Receba Nossos Artigos por Email",
+      "subtitle": "Fique por dentro das últimas tendências de IA e automação",
+      "placeholder": "Seu email",
+      "subscribe": "Inscrever",
+      "contact": "Ou fale diretamente com nossos especialistas"
+    }
+  },
+  "services": {
+    "automation": {
+      "title": "Automação de Processos com IA",
+      "problem": "Seus colaboradores gastam 20 horas semanais em tarefas repetitivas?",
+      "solution": "Transforme processos manuais em operações automatizadas inteligentes. Reduza custos, aumente eficiência e libere sua equipe para tarefas estratégicas com soluções de automação que trabalham 24/7."
+    },
+    "agents": {
+      "title": "Agentes de IA Personalizados",
+      "problem": "Precisa escalar atendimento sem aumentar custos?",
+      "solution": "Chatbots inteligentes e assistentes virtuais que resolvem 80% das consultas automaticamente, disponíveis 24/7 e integrados aos seus sistemas."
+    },
+    "marketing": {
+      "title": "Marketing Digital Inteligente",
+      "problem": "Campanhas ineficientes e ROI difícil de medir?",
+      "solution": "Estratégias de marketing digital impulsionadas por IA, com automação de campanhas, análise preditiva e otimização contínua para maximizar resultados."
+    }
+  },
+  "roi": {
+    "title": "Calcule seu ROI",
+    "subtitle": "Insira suas métricas atuais e veja a economia projetada com automação.",
+    "privacy": "Todos os dados ficam no seu navegador - privacidade garantida",
+    "inputs": {
+      "hours": "Horas gastas por semana em tarefas repetitivas",
+      "cost": "Custo médio por hora (colaborador)",
+      "volume": "Volume de processos/mês",
+      "reduction": "Redução esperada com automação"
+    },
+    "current": {
+      "title": "Custo Atual",
+      "month": "Por mês",
+      "year": "Por ano"
+    },
+    "savings": {
+      "title": "Economia Projetada",
+      "hours": "Horas economizadas/mês",
+      "month": "Economia/mês",
+      "year": "Economia/ano"
+    },
+    "investment": {
+      "title": "Retorno do Investimento",
+      "roi": "ROI estimado",
+      "payback": "Payback"
+    },
+    "cta": {
+      "title": "Pronto para economizar?",
+      "subtitle": "Fale com nossos especialistas e descubra como podemos ajudar",
+      "button": "Solicitar Consultoria Gratuita"
+    }
+  },
+  "currency": {
+    "title": "Moeda",
+    "update": "Atualizar taxas",
+    "updating": "Atualizando...",
+    "updated": "Atualizado"
+  }
+}

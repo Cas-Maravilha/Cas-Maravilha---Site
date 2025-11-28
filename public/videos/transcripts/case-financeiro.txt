@@ -1,0 +1,30 @@
+TRANSCRIÇÃO COMPLETA - Case: Automação de Processos Financeiros
+Duração: 1:30
+Data: 2024
+
+[00:00-00:10] NARRADOR
+Neste vídeo, mostramos como a empresa XYZ transformou completamente seus processos financeiros com automação inteligente. Antes da implementação, o departamento financeiro enfrentava desafios significativos.
+
+[00:10-00:25] ANTES - SITUAÇÃO
+O processo manual levava dois dias completos para processar apenas 50 transações financeiras. A equipe trabalhava com uma taxa de erro de 8%, o que resultava em retrabalho constante e atrasos nos pagamentos. O custo por processo era de AOA 5.000, tornando a operação financeira muito onerosa.
+
+[00:25-00:45] SOLUÇÃO - IMPLEMENTAÇÃO
+Com a implementação da nossa solução de automação, desenvolvemos workflows inteligentes que integram o sistema ERP da empresa com plataformas bancárias. Utilizamos tecnologias como n8n para orquestração e TensorFlow para validação inteligente de documentos. O processo foi implementado em apenas 6 semanas, com treinamento completo da equipe.
+
+[00:45-01:00] DEPOIS - RESULTADOS
+Após a automação, o mesmo processo agora processa 500 transações em apenas duas horas, representando um aumento de 900% no volume processado. A taxa de erro caiu para apenas 0,1%, uma redução de 98%. O custo por processo foi reduzido para AOA 200, uma economia de 94%.
+
+[01:00-01:15] DEPOIMENTO
+MARIA SILVA, Diretora Financeira da Empresa XYZ: "A automação transformou completamente nosso departamento financeiro. Reduzimos custos em 90% e aumentamos a precisão drasticamente. Nossa equipe agora pode focar em análises estratégicas ao invés de trabalho manual repetitivo. O ROI foi alcançado em apenas 6 meses."
+
+[01:15-01:30] ENCERRAMENTO
+Os resultados incluem redução de tempo de 96%, redução de custos de 94%, redução de erros de 98%, aumento de volume de 900% e um ROI de 4,2 vezes em apenas 6 meses. Quer transformar seus processos financeiros também? Agende uma consultoria gratuita conosco.
+
+---
+MÉTRICAS MENCIONADAS:
+- Tempo de processamento: De 2 dias para 2 horas (-96%)
+- Volume processado: De 50 para 500 transações (+900%)
+- Taxa de erro: De 8% para 0,1% (-98%)
+- Custo por processo: De AOA 5.000 para AOA 200 (-94%)
+- ROI: 4,2x em 6 meses
+
